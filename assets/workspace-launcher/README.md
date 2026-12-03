@@ -21,13 +21,13 @@ On Windows, use `gradlew.bat`. The APK is in `build/outputs/apk/debug/workspace-
 
 ## Launcher icon
 
-The icon pairs Primer's warm ivory background with a matte coral play cube. PICO OS uses the two artwork layers and their signed distance fields through the `icon.3d.list` and `icon.sdf.list` manifest entries. Android surfaces can use the flattened `ic_spatial_launcher` icon.
+A flat coral play button sits on Primer's warm ivory background. PICO OS uses the two artwork layers and their signed distance fields through the `icon.3d.list` and `icon.sdf.list` manifest entries. Android surfaces can use the flattened `ic_spatial_launcher` icon.
 
-The cube was generated with ImageGen as a centered, transparent foreground. The prompt called for a softly beveled coral cube (`#E66F61`), an inset ivory play triangle (`#FCF7EE`), matte clay surfaces, and a near-front orthographic view. PICO CLI generated the final layer arrays, SDFs, and flattened launcher image.
+ImageGen edited the transparent foreground. PICO CLI generated the foreground layer, SDF, and flattened launcher image.
 
 <details>
 <summary>ImageGen prompt</summary>
 
-> Create the FOREGROUND LAYER ONLY for a small spatial launcher icon for Primer, a warm and friendly 3D learning workshop. A single unmistakable softly bevelled cube in Primer coral red (#E66F61), with a shallow inset warm ivory (#FCF7EE) right-pointing PLAY triangle on its front face, like a beautifully made matte clay toy. Soft peach-coral highlight on the top, slightly darker baked coral on the right side, restrained ambient occlusion and no outline. The dominant front face must be basically square and almost front-on, with the upper and right faces barely visible in a gentle, orthographic three-quarter view. The chunky ivory play triangle is centered on the front face and is easily legible at small app icon sizes. The cube is centered in a square image and occupies about the central 62% of width and height, with ample clear margins. Crisp independently usable true transparent cutout, no background, no disc or base plate, no floor shadow, no drop shadow beyond the object's silhouette, no words, no letters, no scene, no frame, no extra shapes. Quiet tactile Primer visual identity, simple strong logo execution, pastel coral rather than saturated red, polished soft-edged edges.
+> Flatten this Primer launcher foreground into a clean, front-facing 2D play badge on true transparency. Keep the coral and warm ivory brand colors, the centered play motif, and generous empty margins. Render exactly one flat, evenly filled coral (#E66F61) rounded square, aligned to the canvas with all sides parallel, occupying roughly 59–62% of the square canvas. Give it a single warm ivory (#FCF7EE), right-pointing play triangle centered optically, with very slightly rounded corners. Use two solid colors with crisp antialiased edges, like a simple 2D vector app icon. Remove every cue of a cube: no visible top or side face, thickness, perspective, bevel, extrusion, highlights, gradients, texture, shadows, outlines, background tile, or text. Outside the coral rounded square must be fully transparent. Keep the play symbol cleanly legible at small launcher sizes.
 
 </details>
