@@ -10,11 +10,7 @@ import tempfile
 import zipfile
 
 MAX_BYTES = 48 * 1024
-SKILL_ROOT = Path(__file__).resolve().parents[1]
-BUNDLED_TEMPLATE = SKILL_ROOT / "assets" / "workspace-launcher"
-TEMPLATE = BUNDLED_TEMPLATE if BUNDLED_TEMPLATE.is_dir() else (
-    SKILL_ROOT / "../../../primertour/workspace-launcher"
-).resolve()
+TEMPLATE = Path(__file__).resolve().parents[1] / "assets" / "workspace-launcher"
 
 
 def read_document(path):

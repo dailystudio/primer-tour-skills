@@ -2,11 +2,9 @@ plugins {
     id("com.android.application")
 }
 
-val defaultWorkspace = if (rootProject == project) "workspace.json"
-    else "../workspace/deliverables/mentor-falling-box/mentor-falling-box.json"
-val workspaceName = providers.gradleProperty("primerWorkspaceJson")
-    .orElse(defaultWorkspace)
-val workspaceJson = workspaceName.map { rootProject.file(it) }
+val workspaceJson = providers.gradleProperty("primerWorkspaceJson")
+    .map { rootProject.file(it) }
+    .orElse(layout.projectDirectory.file("workspace.json").asFile)
 val defaultEditable = providers.gradleProperty("primerWorkspaceEditable")
     .map(String::toBooleanStrict).orElse(false)
 val launcherId = providers.gradleProperty("primerWorkspaceApplicationId")
