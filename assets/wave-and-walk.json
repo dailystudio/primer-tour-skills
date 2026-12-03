@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "name": "Wave and Walk",
+  "objects": [
+    {
+      "asset": "mentor",
+      "name": "Workshop Mentor",
+      "pose": {
+        "x": -0.35,
+        "z": -0.28,
+        "yaw": 0,
+        "scale": 0.8
+      },
+      "timeline": {
+        "points": [
+          {
+            "time": 0,
+            "clip": "Wave",
+            "transition": {
+              "clip": "Walk",
+              "easing": "Linear"
+            }
+          },
+          {
+            "time": 3,
+            "x": 0.28,
+            "clip": "Celebrate"
+          }
+        ]
+      }
+    },
+    {
+      "asset": "cube",
+      "name": "Moving Cube",
+      "pose": {
+        "x": 0.36,
+        "z": 0.35,
+        "scale": 0.7
+      },
+      "timeline": {
+        "points": [
+          {
+            "time": 0
+          },
+          {
+            "time": 6,
+            "x": -0.36,
+            "yaw": 90
+          }
+        ]
+      }
+    }
+  ]
+}

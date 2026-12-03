@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "name": "Moving Cube",
+  "objects": [
+    {
+      "asset": "cube",
+      "name": "Cube",
+      "pose": { "x": -0.35 },
+      "timeline": {
+        "points": [
+          { "time": 0 },
+          { "time": 2, "x": 0.35, "yaw": 90 }
+        ]
+      }
+    }
+  ]
+}
